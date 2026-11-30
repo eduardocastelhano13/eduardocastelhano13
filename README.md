@@ -11,7 +11,7 @@
 
 ## Sobre mim
 
-Programador Web certificado pelo Senac, em fase de conclusão da formação em Desenvolvimento Full Stack. Tenho interesse em engenharia de computação, desenvolvimento de software e soluções que resolvam problemas reais.
+Programador Web certificado pelo Senac, com formação em Desenvolvimento Full Stack em 2026. Tenho interesse em engenharia de computação, desenvolvimento de software e soluções que resolvam problemas reais.
 
 Busco minha primeira oportunidade profissional em tecnologia, com foco em desenvolvimento, suporte e qualidade de software.
 
@@ -41,10 +41,10 @@ Projeto integrador educacional realizado no contexto da parceria entre os cursos
 
 ## Formação
 
-| Curso | Instituição | Situação |
+| Curso | Instituição | Conclusão |
 | --- | --- | --- |
-| Programador Web — 300 horas | Senac | Concluído em 2026 |
-| Desenvolvedor Full Stack | Senac | Em fase de conclusão |
+| Programador Web — 300 horas | Senac | 28/08/2026 |
+| Desenvolvedor Full Stack | Senac | 18/12/2026 |
 
 ## Atividade no GitHub
 
