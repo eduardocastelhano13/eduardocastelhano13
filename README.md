@@ -11,7 +11,7 @@
 
 ## Sobre mim
 
-Programador Web certificado pelo Senac, com formação em Desenvolvimento Full Stack em 2026. Tenho interesse em engenharia de computação, desenvolvimento de software e soluções que resolvam problemas reais.
+Programador Web certificado pelo Senac, com formação em Desenvolvimento Full Stack. Tenho interesse em engenharia de computação, desenvolvimento de software e soluções que resolvam problemas reais.
 
 Busco minha primeira oportunidade profissional em tecnologia, com foco em desenvolvimento, suporte e qualidade de software.
 
@@ -48,7 +48,17 @@ Projeto integrador educacional realizado no contexto da parceria entre os cursos
 
 ## Atividade no GitHub
 
-[Confira minhas contribuições e repositórios](https://github.com/eduardocastelhano13?tab=repositories).
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=eduardocastelhano13&amp;show_icons=true&amp;title_color=D4AF37&amp;text_color=FFFFFF&amp;icon_color=D4AF37&amp;bg_color=0B192F&amp;hide_border=true" alt="Estatísticas públicas do GitHub" width="48%">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardocastelhano13&amp;layout=compact&amp;title_color=D4AF37&amp;text_color=FFFFFF&amp;bg_color=0B192F&amp;hide_border=true" alt="Linguagens dos repositórios públicos" width="48%">
+
+</div>
+
+Os cartões consultam dados públicos por meio de um serviço externo; linguagens representam volume de código, não nível de domínio.
+
+[Calendário de contribuições no GitHub](https://github.com/eduardocastelhano13#contribution-activity) · [Todos os repositórios](https://github.com/eduardocastelhano13?tab=repositories).
 
 ---
 
